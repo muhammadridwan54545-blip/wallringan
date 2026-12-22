@@ -1,0 +1,14 @@
+# Hasil build Rust
+/target/
+
+# Keluaran render/contoh lokal
+/out/
+
+# File wallpaper contoh tidak ikut repo
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+*.wmv
+*.gif
